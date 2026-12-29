@@ -8,12 +8,12 @@ The apps will be free. They aren't on the App Store yet; this page will link to 
 
 ## Download TailPlayer HD Server
 
-**[TailPlayer HD Server 1.0.0 for Windows 11 x64](https://github.com/thepuzzlepups/tailplayer-hd/releases/tag/server-v1.0.0)**
+**[TailPlayer HD Server 1.1.1 for Windows 11 x64](https://github.com/thepuzzlepups/tailplayer-hd/releases/tag/server-v1.1.1)**
 
 On that page:
 
-- `TailPlayerHD-Server-1.0.0-x64.msi`: the installer. It includes the .NET runtime and FFmpeg.
-- `TailPlayerHD-Server-1.0.0-x64.msi.sha256`: its SHA-256 hash, to check the download.
+- `TailPlayerHD-Server-1.1.1-x64.msi`: the installer. It includes the .NET runtime and FFmpeg.
+- `TailPlayerHD-Server-1.1.1-x64.msi.sha256`: its SHA-256 hash, to check the download.
 - `RELEASE-README.md`: how to check the download, install, add your folders and uninstall.
 - `THIRD-PARTY-NOTICES.txt`: the licences of the software included.
 - The source code of the FFmpeg build inside the installer (see below).
