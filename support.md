@@ -2,7 +2,7 @@
 
 ## Getting started
 
-1. Install [TailPlayer HD Server](https://github.com/thepuzzlepups/tailplayer-hd/releases/tag/server-v1.0.0)
+1. Install [TailPlayer HD Server](https://github.com/thepuzzlepups/tailplayer-hd/releases/tag/server-v1.1.1)
    on a Windows 11 PC and add your folders, as its `RELEASE-README.md` explains.
 2. Install TailPlayer HD on your iPhone, iPad, Mac or Apple TV, on the same network. The apps aren't on
    the App Store yet.
