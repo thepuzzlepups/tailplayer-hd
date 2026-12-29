@@ -1,6 +1,6 @@
 # TailPlayer HD Privacy Policy
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 TailPlayer HD is an app for iPhone, iPad, Mac and Apple TV that plays the videos, photos and documents
 on your own computer, through TailPlayer HD Server, an app you install on that computer.
@@ -14,16 +14,23 @@ receives no data from the app or the server.
 
 - **On your computer:** TailPlayer HD Server keeps its settings, an index of your library folders, your
   playback positions, your smart playlists and, if you turn on a password, the devices you've signed in.
-  It's stored on that computer only. Warnings and errors go to that computer's Windows event log.
+  It's stored on that computer only. Warnings and errors go to that computer's Windows event log. Files it
+  prepares for download are kept in a folder you can choose, and deleted after a few days (3 unless you change it).
 - **If you let the server run as a Windows user**, for folders on a NAS, the settings window hands that
   user's password to Windows, which keeps it for the service. TailPlayer HD doesn't store it.
 - **On each Apple device:** the app keeps the addresses of your servers, playback positions waiting to
-  sync with your server, any videos you download, and your settings. Sign-in tokens, and the Mac and
+  sync with your server, anything you download, and your settings. Sign-in tokens, and the Mac and
   Apple TV PIN (as a one-way hash), are kept in the device's Keychain.
+- **On an SD card or external drive, if you choose one on iPhone or iPad:** the files you download to it, and a
+  small list of them (names, resolution, size, and which server they came from), so that they can be played on
+  another iPhone or iPad. They're in a folder called "TailPlayer HD". The app doesn't read or change anything else
+  on the drive. Files on the drive aren't encrypted or covered by the app's lock, so anyone who has the drive can
+  open them.
 - Deleting the app removes its server list, playback positions, settings and downloads from an iPhone, iPad or
   Apple TV. Sign-in tokens and the PIN's hash can stay in the device's Keychain after that. To delete a server's
   sign-in token, choose "Forget This Server" in the app before you delete it. On a Mac, the app's data folder
-  (in Library/Containers) can also stay until you delete it.
+  (in Library/Containers) can also stay until you delete it. Files on an SD card or
+  drive stay there until you delete them.
 
 ## Network connections
 
