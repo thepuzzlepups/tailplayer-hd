@@ -1,6 +1,6 @@
 # TailPlayer HD Privacy Policy
 
-Last updated: 24 December 2026
+Last updated: 29 December 2026
 
 TailPlayer HD is an app for iPhone, iPad, Mac and Apple TV that plays the videos, photos and documents
 on your own computer, through TailPlayer HD Server, an app you install on that computer.
@@ -20,7 +20,10 @@ receives no data from the app or the server.
 - **On each Apple device:** the app keeps the addresses of your servers, playback positions waiting to
   sync with your server, any videos you download, and your settings. Sign-in tokens, and the Mac and
   Apple TV PIN (as a one-way hash), are kept in the device's Keychain.
-- Deleting the app removes everything it stored on that device.
+- Deleting the app removes its server list, playback positions, settings and downloads from an iPhone, iPad or
+  Apple TV. Sign-in tokens and the PIN's hash can stay in the device's Keychain after that. To delete a server's
+  sign-in token, choose "Forget This Server" in the app before you delete it. On a Mac, the app's data folder
+  (in Library/Containers) can also stay until you delete it.
 
 ## Network connections
 
