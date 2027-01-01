@@ -32,7 +32,7 @@ signed in.
 
 For a Synology NAS with an Intel or AMD processor and DSM 7.2 or later:
 
-- `TailPlayerHD-Server-1.3.0-0001-x86_64.spk`: the package. It's new, and hasn't been tested on a real NAS yet.
+- `TailPlayerHD-Server-1.3.0-0001-x86_64.spk`: the package. It's new, and has been tested on one NAS so far.
 - `SYNOLOGY-README.md`: how to install it, and how to give it access to your shared folders.
 
 ## Help
