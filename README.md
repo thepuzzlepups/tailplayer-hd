@@ -13,12 +13,12 @@ aren't on the App Store yet; this page will link to them when they are.
 
 ## Download TailPlayer HD Server
 
-**[TailPlayer HD Server 1.3.0 for Windows 11 x64 and Synology NAS](https://github.com/thepuzzlepups/tailplayer-hd/releases/tag/server-v1.3.0)**
+**[TailPlayer HD Server 1.4.0 for Windows 11 x64 and Synology NAS](https://github.com/thepuzzlepups/tailplayer-hd/releases/tag/server-v1.4.0)**
 
 On that page, for Windows:
 
-- `TailPlayerHD-Server-1.3.0-x64.msi`: the installer. It includes the .NET runtime and FFmpeg.
-- `TailPlayerHD-Server-1.3.0-x64.msi.sha256`: its SHA-256 hash, to check the download.
+- `TailPlayerHD-Server-1.4.0-x64.msi`: the installer. It includes the .NET runtime and FFmpeg.
+- `TailPlayerHD-Server-1.4.0-x64.msi.sha256`: its SHA-256 hash, to check the download.
 - `RELEASE-README.md`: how to check the download, install, add your folders and uninstall.
 - `THIRD-PARTY-NOTICES.txt`: the licences of the software included.
 - The source code of the FFmpeg build inside the installer (see below).
@@ -32,7 +32,7 @@ signed in.
 
 For a Synology NAS with an Intel or AMD processor and DSM 7.2 or later:
 
-- `TailPlayerHD-Server-1.3.0-0001-x86_64.spk`: the package. It's new, and has been tested on one NAS so far.
+- `TailPlayerHD-Server-1.4.0-0002-x86_64.spk`: the package. It's new, and has been tested on one NAS so far.
 - `SYNOLOGY-README.md`: how to install it, and how to give it access to your shared folders.
 
 ## Help

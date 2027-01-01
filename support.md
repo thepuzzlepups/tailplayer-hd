@@ -2,7 +2,7 @@
 
 ## Getting started
 
-1. Install [TailPlayer HD Server](https://github.com/thepuzzlepups/tailplayer-hd/releases/tag/server-v1.3.0)
+1. Install [TailPlayer HD Server](https://github.com/thepuzzlepups/tailplayer-hd/releases/tag/server-v1.4.0)
    on a Windows 11 PC and add your folders, as its `RELEASE-README.md` explains. For a Synology NAS, follow
    `SYNOLOGY-README.md` on the same page.
 2. Install [TailPlayer HD from the App Store](https://apps.apple.com/au/app/tailplayer-hd/id6851426310)
