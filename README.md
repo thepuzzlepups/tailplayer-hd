@@ -4,7 +4,12 @@ TailPlayer HD plays the videos, photos and documents on your own computer on iPh
 Apple TV. They play from **TailPlayer HD Server**, a free app you install on a Windows PC or a
 Synology NAS on your home network.
 
-The apps will be free. They aren't on the App Store yet; this page will link to them when they are.
+## Get the app
+
+**[TailPlayer HD for iPhone and iPad on the App Store](https://apps.apple.com/au/app/tailplayer-hd/id6851426310)**
+
+It's free, needs iOS 18 or iPadOS 18 or later, and is available in Australia only. The Mac and Apple TV apps
+aren't on the App Store yet; this page will link to them when they are.
 
 ## Download TailPlayer HD Server
 

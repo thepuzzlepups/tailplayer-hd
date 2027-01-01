@@ -5,8 +5,9 @@
 1. Install [TailPlayer HD Server](https://github.com/thepuzzlepups/tailplayer-hd/releases/tag/server-v1.3.0)
    on a Windows 11 PC and add your folders, as its `RELEASE-README.md` explains. For a Synology NAS, follow
    `SYNOLOGY-README.md` on the same page.
-2. Install TailPlayer HD on your iPhone, iPad, Mac or Apple TV, on the same network. The apps aren't on
-   the App Store yet.
+2. Install [TailPlayer HD from the App Store](https://apps.apple.com/au/app/tailplayer-hd/id6851426310)
+   on your iPhone or iPad, on the same network. It's available in Australia only. The Mac and Apple TV apps
+   aren't on the App Store yet.
 3. Open the app. It finds the server on its own.
 
 Until you add a server, the app shows a built-in Demo Library, so you can try every screen.
